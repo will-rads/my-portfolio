@@ -4,7 +4,33 @@
   "installCommand": null,
   "outputDirectory": ".",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/job",
+      "destination": "https://william.consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/job/",
+      "destination": "https://william.consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "william-radiyeh.vercel.app"
+        }
+      ],
+      "destination": "https://william.consulting/:path*",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/", "destination": "/job/" }
+    {
+      "source": "/cv",
+      "destination": "/william-radiyeh-resume-ats.pdf"
+    }
   ]
 }

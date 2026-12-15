@@ -7,6 +7,8 @@
 <meta name="description" content="William Radiyeh builds the commercial engine: sales collateral, client-facing products, pipeline visibility, and the AI automation underneath it."/>
 <meta property="og:title" content="William Radiyeh - Growth, AI, and Commercial Systems"/>
 <meta property="og:description" content="Sales collateral, client-facing products, pipeline reporting, and the AI automation that runs them."/>
+<link rel="canonical" href="https://william.consulting/"/>
+<meta property="og:url" content="https://william.consulting/"/>
 <meta property="og:type" content="website"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%232850FF'/%3E%3Ctext%20x='32'%20y='45'%20font-family='Arial,sans-serif'%20font-size='40'%20font-weight='700'%20fill='%23FFFFFF'%20text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E"/>
 <!-- Restyled to the fayazara/portfolio-site-template look: one narrow column on
@@ -14,8 +16,8 @@
      ponytail: variable NAMES are kept from the old dark theme (--ink, --t-on-dark…)
      purely so none of the existing markup or GSAP selectors had to change. -->
 <style>
-@font-face{font-family:Geist;src:url("../assets/fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap;font-style:normal}
-@font-face{font-family:"Geist Mono";src:url("../assets/fonts/GeistMono-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap;font-style:normal}
+@font-face{font-family:Geist;src:url("/assets/fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap;font-style:normal}
+@font-face{font-family:"Geist Mono";src:url("/assets/fonts/GeistMono-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap;font-style:normal}
 :root{
   --ink:#FAFAFA;          /* page */
   --surface:#FFFFFF;
@@ -365,7 +367,7 @@ html:not(.js) .rise{opacity:1;transform:none}
 
 <nav><div class="nav-in">
   <span class="copy">&copy; William Radiyeh</span>
-  <span class="nav-links"><a href="#index">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></span>
+  <span class="nav-links"><a href="#index">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="/cv" download="William-Radiyeh-CV.pdf">Download CV</a></span>
 </div></nav>
 
 <!-- HERO (light) -->
@@ -384,7 +386,7 @@ html:not(.js) .rise{opacity:1;transform:none}
         </div>
       </div>
       <figure class="hero-portrait">
-        <img src="../assets/headshot.png" alt="William Radiyeh"/>
+        <img src="/assets/headshot.png" alt="William Radiyeh"/>
         <figcaption class="tagcorner"><small>Growth / AI</small>Builder</figcaption>
       </figure>
     </div>
@@ -400,24 +402,24 @@ html:not(.js) .rise{opacity:1;transform:none}
       <div class="folder-in">
         <svg class="back" viewBox="0 0 400 340" aria-hidden="true"><defs><linearGradient id="fg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#e2e2e2"/></linearGradient></defs><path d="M0,26 A26,26 0 0 1 26,0 L154,0 A26,26 0 0 1 180,26 A34,34 0 0 0 214,60 L370,60 A30,30 0 0 1 400,90 L400,310 A30,30 0 0 1 370,340 L30,340 A30,30 0 0 1 0,310 Z" fill="url(#fg1)"/><path d="M0,26 A26,26 0 0 1 26,0 L154,0 A26,26 0 0 1 180,26 A34,34 0 0 0 214,60 L370,60 A30,30 0 0 1 400,90 L400,310 A30,30 0 0 1 370,340 L30,340 A30,30 0 0 1 0,310 Z" fill="none" stroke="white" stroke-opacity=".8"/></svg>
         <div class="folder-items">
-          <div class="fitem" data-w="32" data-href="https://namou-brochures.vercel.app/maireed-5576-sqft-plot/" data-label="Open the generated brochure" data-title="Brochure pipeline" style="top:6%;width:32%;margin-left:-16%;aspect-ratio:.75"><div class="fcard"><img src="../assets/previews/brochure-after-v2.png" alt="Generated brochure page" loading="lazy"/></div>
+          <div class="fitem" data-w="32" data-href="https://namou-brochures.vercel.app/maireed-5576-sqft-plot/" data-label="Open the generated brochure" data-title="Brochure pipeline" style="top:6%;width:32%;margin-left:-16%;aspect-ratio:.75"><div class="fcard"><img src="/assets/previews/brochure-after-v2.png" alt="Generated brochure page" loading="lazy"/></div>
           <template class="fdetail-src">
 
         <h3 class="sys-h">Sheet row in, <span class="ac">live site out</span></h3>
         <p class="sys-desc">Scheduled n8n workflow, 29 nodes. Reads ready rows from a sheet of land plots, pulls the Drive images, runs two Gemini passes to turn a row into a branded HTML page, deploys it to Vercel, and generates a Rebrandly link. Writes the link back to the sheet and marks the row done. No manual steps.</p>
         <div class="ba ba-01">
-          <div class="t-tilt" data-lb="pdf" data-src="../assets/brochure-maireed-5505-before.pdf" data-mobile-src="../assets/previews/brochure-before.png" data-title="Designer brochure (before)">
+          <div class="t-tilt" data-lb="pdf" data-src="/assets/brochure-maireed-5505-before.pdf" data-mobile-src="/assets/previews/brochure-before.png" data-title="Designer brochure (before)">
             <div class="t-tilt-card">
               <span class="pv-label">Designer, one brochure at a time</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/brochure-before.png" alt="First page of the designer brochure" loading="eager"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/brochure-before.png" alt="First page of the designer brochure" loading="eager"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
           </div>
-          <div class="t-tilt" data-lb="site" data-src="https://namou-brochures.vercel.app/maireed-5576-sqft-plot/" data-mobile-src="../assets/previews/brochure-after-v2.png" data-title="Live brochure site (after)" data-link="https://namou-brochures.vercel.app/maireed-5576-sqft-plot/">
+          <div class="t-tilt" data-lb="site" data-src="https://namou-brochures.vercel.app/maireed-5576-sqft-plot/" data-mobile-src="/assets/previews/brochure-after-v2.png" data-title="Live brochure site (after)" data-link="https://namou-brochures.vercel.app/maireed-5576-sqft-plot/">
             <div class="t-tilt-card">
               <span class="pv-label">Pipeline, every ready row</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/brochure-after-v2.png" alt="Live brochure site preview" loading="eager"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/brochure-after-v2.png" alt="Live brochure site preview" loading="eager"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
@@ -426,24 +428,24 @@ html:not(.js) .rise{opacity:1;transform:none}
         <p class="pv-note">29 nodes, one schedule, zero manual steps.</p>
         <div class="chips"><span class="chip-t">n8n</span><span class="chip-t">Sheets</span><span class="chip-t">Drive</span><span class="chip-t">Gemini</span><span class="chip-t">Vercel</span><span class="chip-t">Rebrandly</span></div>
           </template></div>
-          <div class="fitem" data-w="32" data-href="../assets/land-eval-alhudaibah-after.html" data-label="Open the bilingual evaluation" data-title="Land evaluations" style="top:6%;width:32%;margin-left:-16%;aspect-ratio:.75"><div class="fcard"><img src="../assets/previews/land-eval-after.png" alt="Bilingual land evaluation" loading="lazy"/></div>
+          <div class="fitem" data-w="32" data-href="/assets/land-eval-alhudaibah-after.html" data-label="Open the bilingual evaluation" data-title="Land evaluations" style="top:6%;width:32%;margin-left:-16%;aspect-ratio:.75"><div class="fcard"><img src="/assets/previews/land-eval-after.png" alt="Bilingual land evaluation" loading="lazy"/></div>
           <template class="fdetail-src">
 
         <h3 class="sys-h">One doc, <span class="ac">two languages</span>, no typing</h3>
         <p class="sys-desc">Webhook-triggered n8n pipeline. A plain Word valuation arrives by email, Gemini extracts it to JSON, and the pipeline builds a 4-page bilingual report (English and Arabic, RTL, Tajawal). PDFShift renders the PDF, it's filed in Drive, and a Rebrandly link goes to the MD for approval.</p>
         <div class="ba ba-02">
-          <div class="t-tilt" data-lb="pdf" data-src="../assets/land-eval-alhudaibah-before.pdf" data-mobile-src="../assets/previews/land-eval-before.png" data-title="Plain Word doc (before)">
+          <div class="t-tilt" data-lb="pdf" data-src="/assets/land-eval-alhudaibah-before.pdf" data-mobile-src="/assets/previews/land-eval-before.png" data-title="Plain Word doc (before)">
             <div class="t-tilt-card">
               <span class="pv-label">Word doc by email</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/land-eval-before.png" alt="First page of the original land evaluation" loading="eager"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/land-eval-before.png" alt="First page of the original land evaluation" loading="eager"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
           </div>
-          <div class="t-tilt" data-lb="html" data-src="../assets/land-eval-alhudaibah-after.html" data-mobile-src="../assets/previews/land-eval-after.png" data-title="Bilingual report (after)">
+          <div class="t-tilt" data-lb="html" data-src="/assets/land-eval-alhudaibah-after.html" data-mobile-src="/assets/previews/land-eval-after.png" data-title="Bilingual report (after)">
             <div class="t-tilt-card">
               <span class="pv-label">Bilingual PDF, filed and linked</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/land-eval-after.png" alt="First page of the bilingual land evaluation" loading="eager"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/land-eval-after.png" alt="First page of the bilingual land evaluation" loading="eager"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
@@ -452,24 +454,24 @@ html:not(.js) .rise{opacity:1;transform:none}
         <p class="pv-note">English and Arabic, right-to-left, same pipeline.</p>
         <div class="chips"><span class="chip-t">n8n</span><span class="chip-t">Gemini</span><span class="chip-t">PDFShift</span><span class="chip-t">Drive</span><span class="chip-t">Rebrandly</span><span class="chip-t">SMTP</span></div>
           </template></div>
-          <div class="fitem" data-w="34" data-href="../assets/outreach-weekly-report.pdf" data-label="Open the weekly report" data-title="LinkedIn outreach" style="top:8%;width:34%;margin-left:-17%;aspect-ratio:.78"><div class="fcard"><img src="../assets/previews/outreach-report.jpg" alt="Weekly meeting dashboard" loading="lazy"/></div>
+          <div class="fitem" data-w="34" data-href="/assets/outreach-weekly-report.pdf" data-label="Open the weekly report" data-title="LinkedIn outreach" style="top:8%;width:34%;margin-left:-17%;aspect-ratio:.78"><div class="fcard"><img src="/assets/previews/outreach-report.jpg" alt="Weekly meeting dashboard" loading="lazy"/></div>
           <template class="fdetail-src">
 
         <h3 class="sys-h">Visibility the <span class="ac">CEO didn't have</span></h3>
         <p class="sys-desc">HeyReach plus n8n logs every send, accept, reply, and meeting across 9 industry segments to Sheets, and throttles sends per segment. The CEO has no access to the COO's LinkedIn, so replies email leadership the instant they land. A weekly PDF shows every meeting booked, ranked by seniority, so the CEO can see how far up the org the pipeline is reaching.</p>
         <div class="ba ba-03">
-          <div class="t-tilt" data-lb="html" data-src="../assets/outreach-reply-alert.html" data-mobile-src="../assets/previews/outreach-alert.png" data-title="Reply alert email (sample)">
+          <div class="t-tilt" data-lb="html" data-src="/assets/outreach-reply-alert.html" data-mobile-src="/assets/previews/outreach-alert.png" data-title="Reply alert email (sample)">
             <div class="t-tilt-card">
               <span class="pv-label">Instant reply alerts to leadership</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/outreach-alert.png" alt="LinkedIn reply alert email preview" loading="eager"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/outreach-alert.png" alt="LinkedIn reply alert email preview" loading="eager"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
           </div>
-          <div class="t-tilt" data-lb="pdf" data-src="../assets/outreach-weekly-report.pdf" data-mobile-src="../assets/previews/outreach-report.jpg" data-title="Weekly meeting dashboard (sent to the CEO)">
+          <div class="t-tilt" data-lb="pdf" data-src="/assets/outreach-weekly-report.pdf" data-mobile-src="/assets/previews/outreach-report.jpg" data-title="Weekly meeting dashboard (sent to the CEO)">
             <div class="t-tilt-card">
               <span class="pv-label">Weekly PDF, meetings booked by seniority</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/outreach-report.jpg" alt="First page of the weekly meeting dashboard" loading="eager"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/outreach-report.jpg" alt="First page of the weekly meeting dashboard" loading="eager"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
@@ -500,24 +502,24 @@ html:not(.js) .rise{opacity:1;transform:none}
         </div>
         <div class="chips"><span class="chip-t">n8n</span><span class="chip-t">Meta Conversions API</span><span class="chip-t">Meta Marketing API</span><span class="chip-t">WhatsApp</span><span class="chip-t">Google Sheets</span></div>
           </template></div>
-          <div class="fitem" data-w="44" data-href="../assets/previews/dashboard-after.jpg" data-label="Open the dashboard preview" data-title="Reporting dashboard" style="top:14%;width:44%;margin-left:-22%;aspect-ratio:1.6"><div class="fcard"><img src="../assets/previews/dashboard-after.jpg" alt="Weekly reporting dashboard" loading="lazy"/></div>
+          <div class="fitem" data-w="44" data-href="/assets/previews/dashboard-after.jpg" data-label="Open the dashboard preview" data-title="Reporting dashboard" style="top:14%;width:44%;margin-left:-22%;aspect-ratio:1.6"><div class="fcard"><img src="/assets/previews/dashboard-after.jpg" alt="Weekly reporting dashboard" loading="lazy"/></div>
           <template class="fdetail-src">
 
         <h3 class="sys-h">From scattered PDFs to <span class="ac">one weekly view</span></h3>
         <p class="sys-desc">Meta, Google, the website, the property portals and outreach each had their own PDF report. Now one dashboard pulls them live: Meta qualified leads and cost per lead, Google Ads, PostHog traffic, Property Finder and Bayut inquiries, meetings and email outreach. Every Monday an email sends the week's numbers, and its link opens a saved copy that matches the email exactly.</p>
         <div class="ba ba-05">
-          <div class="t-tilt" data-lb="img" data-src="../assets/previews/reports-before.jpg" data-mobile-src="../assets/previews/reports-before.jpg" data-title="Before: one PDF per channel">
+          <div class="t-tilt" data-lb="img" data-src="/assets/previews/reports-before.jpg" data-mobile-src="/assets/previews/reports-before.jpg" data-title="Before: one PDF per channel">
             <div class="t-tilt-card">
               <span class="pv-label">Before, one PDF per channel</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/reports-before.jpg" alt="Five separate PDF reports for Meta, Google, portals, website and ads" loading="lazy"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/reports-before.jpg" alt="Five separate PDF reports for Meta, Google, portals, website and ads" loading="lazy"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
           </div>
-          <div class="t-tilt" data-lb="img" data-src="../assets/previews/dashboard-after.jpg" data-mobile-src="../assets/previews/dashboard-after.jpg" data-title="After: the weekly overview">
+          <div class="t-tilt" data-lb="img" data-src="/assets/previews/dashboard-after.jpg" data-mobile-src="/assets/previews/dashboard-after.jpg" data-title="After: the weekly overview">
             <div class="t-tilt-card">
               <span class="pv-label">After, every channel on one page</span>
-              <div class="shot"><img class="mobile-shot" src="../assets/previews/dashboard-after.jpg" alt="Weekly overview dashboard with leads, spend, website and portal numbers" loading="lazy"/></div>
+              <div class="shot"><img class="mobile-shot" src="/assets/previews/dashboard-after.jpg" alt="Weekly overview dashboard with leads, spend, website and portal numbers" loading="lazy"/></div>
               <button class="pv-open" type="button">View</button>
               <div class="t-tilt-glare"></div>
             </div>
@@ -541,7 +543,7 @@ html:not(.js) .rise{opacity:1;transform:none}
             <span class="project-type">Company site</span>
             <p class="sys-desc">A clearer digital home bringing the company, its property portfolio, and its investor story into one focused experience.</p>
           </template></div>
-          <div class="fitem" data-title="Interactive Sales Deck" data-w="44" data-href="https://video.namou.ae/" data-label="Open the sales deck" style="top:16%;width:44%;margin-left:-22%;aspect-ratio:1.6"><div class="fcard"><img src="../assets/previews/sales-deck.jpg" alt="Interactive sales deck" loading="lazy"/></div>
+          <div class="fitem" data-title="Interactive Sales Deck" data-w="44" data-href="https://video.namou.ae/" data-label="Open the sales deck" style="top:16%;width:44%;margin-left:-22%;aspect-ratio:1.6"><div class="fcard"><img src="/assets/previews/sales-deck.jpg" alt="Interactive sales deck" loading="lazy"/></div>
           <template class="fdetail-src">
             <span class="project-type">Sales</span>
             <p class="sys-desc">A live sales environment combining masterplans, payment plans, and investment tools for faster, clearer buyer conversations.</p>
@@ -560,15 +562,15 @@ html:not(.js) .rise{opacity:1;transform:none}
       <div class="folder-in">
         <svg class="back" viewBox="0 0 400 340" aria-hidden="true"><defs><linearGradient id="fg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#e2e2e2"/></linearGradient></defs><path d="M0,26 A26,26 0 0 1 26,0 L154,0 A26,26 0 0 1 180,26 A34,34 0 0 0 214,60 L370,60 A30,30 0 0 1 400,90 L400,310 A30,30 0 0 1 370,340 L30,340 A30,30 0 0 1 0,310 Z" fill="url(#fg3)"/><path d="M0,26 A26,26 0 0 1 26,0 L154,0 A26,26 0 0 1 180,26 A34,34 0 0 0 214,60 L370,60 A30,30 0 0 1 400,90 L400,310 A30,30 0 0 1 370,340 L30,340 A30,30 0 0 1 0,310 Z" fill="none" stroke="white" stroke-opacity=".8"/></svg>
         <div class="folder-items">
-          <div class="fitem" data-title="Leading AI Implementation Programme" data-w="46" data-href="https://certify.sbs.ox.ac.uk/a90e0021-117d-4c67-8f2a-5e3b7f58634f" data-label="Verify with Oxford" style="top:18%;width:46%;margin-left:-23%;aspect-ratio:1.42"><div class="fcard"><img src="../assets/oxford-cert.png" alt="Oxford certificate" loading="lazy"/></div>
+          <div class="fitem" data-title="Leading AI Implementation Programme" data-w="46" data-href="https://certify.sbs.ox.ac.uk/a90e0021-117d-4c67-8f2a-5e3b7f58634f" data-label="Verify with Oxford" style="top:18%;width:46%;margin-left:-23%;aspect-ratio:1.42"><div class="fcard"><img src="/assets/oxford-cert.png" alt="Oxford certificate" loading="lazy"/></div>
           <template class="fdetail-src">
             <p class="sys-desc">Sa&iuml;d Business School, University of Oxford, 2026.</p>
           </template></div>
-          <div class="fitem" data-title="ElevateME Mentorship Programme" data-w="46" data-href="https://certificates.chronus.com/certificates/a3-2e70dc21-72eb-4cfc-813d-d343ec2dfc81-2684938" data-label="Verify with PwC" style="top:18%;width:46%;margin-left:-23%;aspect-ratio:1.42"><div class="fcard"><img src="../assets/pwc-certificate.png" alt="PwC ElevateME certificate" loading="lazy"/></div>
+          <div class="fitem" data-title="ElevateME Mentorship Programme" data-w="46" data-href="https://certificates.chronus.com/certificates/a3-2e70dc21-72eb-4cfc-813d-d343ec2dfc81-2684938" data-label="Verify with PwC" style="top:18%;width:46%;margin-left:-23%;aspect-ratio:1.42"><div class="fcard"><img src="/assets/pwc-certificate.png" alt="PwC ElevateME certificate" loading="lazy"/></div>
           <template class="fdetail-src">
             <p class="sys-desc">PwC Middle East.</p>
           </template></div>
-          <div class="fitem" data-title="Azure AI Fundamentals" data-w="46" data-href="https://learn.microsoft.com/en-us/users/williamradiyeh-0300/credentials/24138b515e09ea3b" data-label="Verify with Microsoft" style="top:18%;width:46%;margin-left:-23%;aspect-ratio:1.42"><div class="fcard"><img src="../assets/microsoft-cert.png" alt="Microsoft Azure AI Fundamentals certificate" loading="lazy"/></div>
+          <div class="fitem" data-title="Azure AI Fundamentals" data-w="46" data-href="https://learn.microsoft.com/en-us/users/williamradiyeh-0300/credentials/24138b515e09ea3b" data-label="Verify with Microsoft" style="top:18%;width:46%;margin-left:-23%;aspect-ratio:1.42"><div class="fcard"><img src="/assets/microsoft-cert.png" alt="Microsoft Azure AI Fundamentals certificate" loading="lazy"/></div>
           <template class="fdetail-src">
             <p class="sys-desc">Microsoft Certified, AI-900.</p>
           </template></div>
@@ -581,21 +583,21 @@ html:not(.js) .rise{opacity:1;transform:none}
       <div class="folder-in">
         <svg class="back" viewBox="0 0 400 340" aria-hidden="true"><defs><linearGradient id="fg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#e2e2e2"/></linearGradient></defs><path d="M0,26 A26,26 0 0 1 26,0 L154,0 A26,26 0 0 1 180,26 A34,34 0 0 0 214,60 L370,60 A30,30 0 0 1 400,90 L400,310 A30,30 0 0 1 370,340 L30,340 A30,30 0 0 1 0,310 Z" fill="url(#fg4)"/><path d="M0,26 A26,26 0 0 1 26,0 L154,0 A26,26 0 0 1 180,26 A34,34 0 0 0 214,60 L370,60 A30,30 0 0 1 400,90 L400,310 A30,30 0 0 1 370,340 L30,340 A30,30 0 0 1 0,310 Z" fill="none" stroke="white" stroke-opacity=".8"/></svg>
         <div class="folder-items">
-          <div class="fitem" data-title="Moteur Check" data-w="50" data-href="https://github.com/will-rads/moteur-check" data-label="View Moteur Check on GitHub" style="top:18%;width:50%;margin-left:-25%;aspect-ratio:2"><div class="fcard"><img src="../assets/previews/moteur-check-github.png" alt="Moteur Check" loading="lazy"/></div>
+          <div class="fitem" data-title="Moteur Check" data-w="50" data-href="https://github.com/will-rads/moteur-check" data-label="View Moteur Check on GitHub" style="top:18%;width:50%;margin-left:-25%;aspect-ratio:2"><div class="fcard"><img src="/assets/previews/moteur-check-github.png" alt="Moteur Check" loading="lazy"/></div>
           <template class="fdetail-src">
         <span class="project-type">Live app / ZAKA FUN Challenge</span>
         <p class="sys-desc">Photograph a Lebanese generator bill, review the extracted figures, and compare the charges with the Ministry's published tariff. Includes a ready-to-send message in English or Lebanese Arabic.</p>
         <div class="project-links"><a href="https://moteur-check.vercel.app/" target="_blank" rel="noopener">Try the app &#8599;</a><a href="https://github.com/will-rads/moteur-check" target="_blank" rel="noopener">GitHub &#8599;</a></div>
       
           </template></div>
-          <div class="fitem" data-title="MarketMind AI" data-w="50" data-href="https://github.com/will-rads/marketmind-ai" data-label="View MarketMind AI on GitHub" style="top:18%;width:50%;margin-left:-25%;aspect-ratio:2"><div class="fcard"><img src="../assets/previews/marketmind-github.png" alt="MarketMind AI" loading="lazy"/></div>
+          <div class="fitem" data-title="MarketMind AI" data-w="50" data-href="https://github.com/will-rads/marketmind-ai" data-label="View MarketMind AI on GitHub" style="top:18%;width:50%;margin-left:-25%;aspect-ratio:2"><div class="fcard"><img src="/assets/previews/marketmind-github.png" alt="MarketMind AI" loading="lazy"/></div>
           <template class="fdetail-src">
         <span class="project-type">Applied AI / In development</span>
         <p class="sys-desc">A research project connecting customer-review sentiment with marketing decisions. The current work covers review-data analysis and a trained sentiment baseline, with evidence-led campaign generation planned next.</p>
         <div class="project-links"><a href="https://github.com/will-rads/marketmind-ai" target="_blank" rel="noopener">Explore the project &#8599;</a></div>
       
           </template></div>
-          <div class="fitem" data-title="Hate Speech Classifier" data-w="50" data-href="https://github.com/will-rads/ethical-content-moderation" data-label="View the hate speech classifier on GitHub" style="top:18%;width:50%;margin-left:-25%;aspect-ratio:2"><div class="fcard"><img src="../assets/previews/hate-speech-github.png" alt="Hate Speech Classifier" loading="lazy"/></div>
+          <div class="fitem" data-title="Hate Speech Classifier" data-w="50" data-href="https://github.com/will-rads/ethical-content-moderation" data-label="View the hate speech classifier on GitHub" style="top:18%;width:50%;margin-left:-25%;aspect-ratio:2"><div class="fcard"><img src="/assets/previews/hate-speech-github.png" alt="Hate Speech Classifier" loading="lazy"/></div>
           <template class="fdetail-src">
         <span class="project-type">NLP / Research</span>
         <p class="sys-desc">A DistilBERT-based classifier for hate speech, offensive language, and neither. Research includes model evaluation and fairness analysis, with documented limits for use beyond the training data.</p>
@@ -618,12 +620,12 @@ html:not(.js) .rise{opacity:1;transform:none}
     <p class="sec-sub rise">Six years across copy, social, paid media, CRM, and marketing leadership, now focused on the infrastructure behind commercial growth.</p>
   </div>
   <div class="dlist">
-    <div class="drow rise"><img src="../assets/logos/namou.png" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Head of Marketing</div><div class="dco">Namou Properties, Dubai</div></div><div class="dw">Sep 2025 - Now</div></div>
-    <div class="drow rise"><img src="../assets/logos/namou.png" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Senior Marketing Manager</div><div class="dco">Namou Properties, Dubai</div></div><div class="dw">May - Sep 2025</div></div>
-    <div class="drow rise"><img src="../assets/logos/800-storage.jpg" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Digital Marketing Manager</div><div class="dco">800 Storage, Dubai</div></div><div class="dw">Jan - May 2025</div></div>
-    <div class="drow rise"><img src="../assets/logos/crypted.png" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">AI / ML Engineer</div><div class="dco">Crypted Security, Dubai</div></div><div class="dw">2025</div></div>
-    <div class="drow rise"><img src="../assets/logos/creatingz.jpg" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Social Media Manager</div><div class="dco">Creatingz S.A.L, Beirut</div></div><div class="dw">2024 - 2025</div></div>
-    <div class="drow rise"><img src="../assets/logos/nudge.jpg" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Marketing Copywriter</div><div class="dco">Nudge Communications, Beirut</div></div><div class="dw">2023 - 2024</div></div>
+    <div class="drow rise"><img src="/assets/logos/namou.png" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Head of Marketing</div><div class="dco">Namou Properties, Dubai</div></div><div class="dw">Sep 2025 - Now</div></div>
+    <div class="drow rise"><img src="/assets/logos/namou.png" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Senior Marketing Manager</div><div class="dco">Namou Properties, Dubai</div></div><div class="dw">May - Sep 2025</div></div>
+    <div class="drow rise"><img src="/assets/logos/800-storage.jpg" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Digital Marketing Manager</div><div class="dco">800 Storage, Dubai</div></div><div class="dw">Jan - May 2025</div></div>
+    <div class="drow rise"><img src="/assets/logos/crypted.png" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">AI / ML Engineer</div><div class="dco">Crypted Security, Dubai</div></div><div class="dw">2025</div></div>
+    <div class="drow rise"><img src="/assets/logos/creatingz.jpg" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Social Media Manager</div><div class="dco">Creatingz S.A.L, Beirut</div></div><div class="dw">2024 - 2025</div></div>
+    <div class="drow rise"><img src="/assets/logos/nudge.jpg" alt="" width="40" height="40" loading="lazy"/><div><div class="drole">Marketing Copywriter</div><div class="dco">Nudge Communications, Beirut</div></div><div class="dw">2023 - 2024</div></div>
   </div>
 </div></section>
 
@@ -638,7 +640,7 @@ html:not(.js) .rise{opacity:1;transform:none}
     <div class="cert-grid">
       <div class="oxford oxford-motion rise">
         <div class="ox-img">
-          <img class="ox-cert" src="../assets/oxford-cert.png" alt="Oxford certificate awarded to William Radiyeh"/>
+          <img class="ox-cert" src="/assets/oxford-cert.png" alt="Oxford certificate awarded to William Radiyeh"/>
         </div>
         <div class="ox-body">
           <div><h4>Leading AI Implementation Programme</h4><div class="sub">Sa&iuml;d Business School, University of Oxford</div></div>
@@ -648,7 +650,7 @@ html:not(.js) .rise{opacity:1;transform:none}
       <div class="cert-pair">
         <div class="oxford pwc-motion rise">
           <div class="ox-img">
-            <img class="pwc-cert" src="../assets/pwc-certificate.png" alt="PwC ElevateME Mentorship Programme certificate awarded to William Radiyeh"/>
+            <img class="pwc-cert" src="/assets/pwc-certificate.png" alt="PwC ElevateME Mentorship Programme certificate awarded to William Radiyeh"/>
           </div>
           <div class="ox-body">
             <div><h4>ElevateME Mentorship Programme</h4><div class="sub">PwC Middle East</div></div>
@@ -657,7 +659,7 @@ html:not(.js) .rise{opacity:1;transform:none}
         </div>
         <div class="oxford microsoft-motion rise">
           <div class="ox-img">
-            <img class="microsoft-cert" src="../assets/microsoft-cert.png" alt="Microsoft Certified Azure AI Fundamentals certificate awarded to William Radiyeh"/>
+            <img class="microsoft-cert" src="/assets/microsoft-cert.png" alt="Microsoft Certified Azure AI Fundamentals certificate awarded to William Radiyeh"/>
           </div>
           <div class="ox-body">
             <div><h4>Azure AI Fundamentals</h4><div class="sub">Microsoft Certified</div></div>
@@ -667,9 +669,9 @@ html:not(.js) .rise{opacity:1;transform:none}
       </div>
     </div>
     <div class="edu rise">
-      <div class="e"><img src="../assets/logos/lau.png" alt="" width="36" height="36" loading="lazy"/><div class="ei"><b>MS, Applied Artificial Intelligence</b><span>Lebanese American University</span></div><div class="ey">2024 - 2026</div></div>
-      <div class="e"><img src="../assets/logos/aub.jpg" alt="" width="36" height="36" loading="lazy"/><div class="ei"><b>BA, Philosophy, Applied &amp; Business Ethics</b><span>American University of Beirut</span></div><div class="ey">2013 - 2018</div></div>
-      <div class="e"><img src="../assets/logos/oxford.png" alt="" width="36" height="36" loading="lazy"/><div class="ei"><b>Leading AI Implementation Programme</b><span>University of Oxford</span></div><div class="ey">2026</div></div>
+      <div class="e"><img src="/assets/logos/lau.png" alt="" width="36" height="36" loading="lazy"/><div class="ei"><b>MS, Applied Artificial Intelligence</b><span>Lebanese American University</span></div><div class="ey">2024 - 2026</div></div>
+      <div class="e"><img src="/assets/logos/aub.jpg" alt="" width="36" height="36" loading="lazy"/><div class="ei"><b>BA, Philosophy, Applied &amp; Business Ethics</b><span>American University of Beirut</span></div><div class="ey">2013 - 2018</div></div>
+      <div class="e"><img src="/assets/logos/oxford.png" alt="" width="36" height="36" loading="lazy"/><div class="ei"><b>Leading AI Implementation Programme</b><span>University of Oxford</span></div><div class="ey">2026</div></div>
     </div>
   </div>
 </div></section>
@@ -683,7 +685,7 @@ html:not(.js) .rise{opacity:1;transform:none}
   </div>
   <div class="project-grid">
     <article class="project-card rise">
-      <a class="project-image" href="https://github.com/will-rads/moteur-check" target="_blank" rel="noopener" aria-label="Moteur Check on GitHub"><img src="../assets/previews/moteur-check-github.png" alt="GitHub repository card for will-rads/moteur-check" width="1200" height="600" loading="lazy"/></a>
+      <a class="project-image" href="https://github.com/will-rads/moteur-check" target="_blank" rel="noopener" aria-label="Moteur Check on GitHub"><img src="/assets/previews/moteur-check-github.png" alt="GitHub repository card for will-rads/moteur-check" width="1200" height="600" loading="lazy"/></a>
       <div class="project-body">
         <span class="project-type">Live app / ZAKA FUN Challenge</span>
         <h3>Moteur Check</h3>
@@ -692,7 +694,7 @@ html:not(.js) .rise{opacity:1;transform:none}
       </div>
     </article>
     <article class="project-card rise">
-      <a class="project-image" href="https://github.com/will-rads/marketmind-ai" target="_blank" rel="noopener" aria-label="MarketMind AI on GitHub"><img src="../assets/previews/marketmind-github.png" alt="GitHub repository card for will-rads/marketmind-ai" width="1200" height="600" loading="lazy"/></a>
+      <a class="project-image" href="https://github.com/will-rads/marketmind-ai" target="_blank" rel="noopener" aria-label="MarketMind AI on GitHub"><img src="/assets/previews/marketmind-github.png" alt="GitHub repository card for will-rads/marketmind-ai" width="1200" height="600" loading="lazy"/></a>
       <div class="project-body">
         <span class="project-type">Applied AI / In development</span>
         <h3>MarketMind AI</h3>
@@ -701,7 +703,7 @@ html:not(.js) .rise{opacity:1;transform:none}
       </div>
     </article>
     <article class="project-card rise">
-      <a class="project-image" href="https://github.com/will-rads/ethical-content-moderation" target="_blank" rel="noopener" aria-label="Hate Speech Classifier on GitHub"><img src="../assets/previews/hate-speech-github.png" alt="GitHub repository card for will-rads/ethical-content-moderation" width="1200" height="600" loading="lazy"/></a>
+      <a class="project-image" href="https://github.com/will-rads/ethical-content-moderation" target="_blank" rel="noopener" aria-label="Hate Speech Classifier on GitHub"><img src="/assets/previews/hate-speech-github.png" alt="GitHub repository card for will-rads/ethical-content-moderation" width="1200" height="600" loading="lazy"/></a>
       <div class="project-body">
         <span class="project-type">NLP / Research</span>
         <h3>Hate Speech Classifier</h3>
