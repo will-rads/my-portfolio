@@ -7,24 +7,13 @@
   "redirects": [
     {
       "source": "/job",
-      "destination": "https://william.consulting/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/job/",
-      "destination": "https://william.consulting/",
+      "destination": "/",
       "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "william-radiyeh.vercel.app"
-        }
-      ],
-      "destination": "https://william.consulting/:path*",
-      "permanent": false
     }
   ],
   "rewrites": [
